@@ -25,7 +25,7 @@ services:
   selenium-chrome:
     image: selenium/standalone-chrome:123.0
     ports:
-      - 4444:4444
+      - '127.0.0.1:4444:4444'
 
 ################################################################################
   mongodb:
